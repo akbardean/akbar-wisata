@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Gambar tidak tersedia">
+  <rect width="800" height="600" fill="#e2e8f0"/>
+  <g fill="#94a3b8">
+    <path d="M310 400l70-90 55 70 35-40 80 60H270z"/>
+    <circle cx="330" cy="260" r="28"/>
+  </g>
+  <text x="400" y="470" font-family="Poppins, Arial, sans-serif" font-size="26" fill="#64748b" text-anchor="middle">Gambar tidak tersedia</text>
+</svg>
